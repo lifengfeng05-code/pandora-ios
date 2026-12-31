@@ -4,7 +4,7 @@ English · [中文](README.zh.md)
 
 > **Xiaomi 17 Pro (`pandora`) iOS 27.3 (`24C69`) hardware progress & lessons (2027-01-01)**: see [Documentation/pandora-24C69-progress.zh-CN.md](Documentation/pandora-24C69-progress.zh-CN.md)
 > - **Safe bring-up mode**: RAM-only boot (`fastboot boot` + `xnuloader`) + disabled 32 GB `v9` DSU (no `slot_a`/`boot_b` writes, no GPT changes).
-> - ✅ **Verified on hardware**: SpringBoard desktop, GPU/Metal (Adreno 840v2), touch/power/volume keys & volume HUD, rear display (`reard`), Wi-Fi (5 GHz + 40.2s password dialog hang fix in `components/wifi/inject_wifipw.c`), speaker audio for system sounds & alerts (`0x0800101b` TDM cfg + restored `audiomxd` + dual CS35L43 amps), 5G mobile data, and Bluetooth power-on + firmware download (`gngbtfw20.tlv` / `gngbtnv20.p3e`, `patch 0x6d58 → 0x959e`) handed off to Darwin.
+> - ✅ **Verified on hardware**: SpringBoard desktop, GPU/Metal (Adreno 840v2), touch/power/volume keys & volume HUD, rear display (`reard`), Wi-Fi (5 GHz + 40.2s password dialog hang fix `libhakios-wifipw.dylib`), speaker audio for system sounds & alerts (`0x0800101b` TDM cfg + restored `audiomxd` + dual CS35L43 amps), 5G mobile data, and Bluetooth power-on + firmware download (`gngbtfw20.tlv` / `gngbtnv20.p3e`, `patch 0x6d58 → 0x959e`) handed off to Darwin.
 > - ⚠️ **Open items**: `bluetoothd` startup `SIGSEGV` (`unslid pc=0x18c9ed8e4`, `far=0x100000000`), Settings ringtone preview audio, Settings Cellular "No SIM" refresh, voice RX `0x437f` call retest, Safari search-bar crash, and display tearing tuning.
 
 iOS 27 on the **Xiaomi 17 Pro** (*pandora*) and **Xiaomi 17 Pro Max** (*popsicle*) (Snapdragon 8 Elite Gen 5 / SM8850),

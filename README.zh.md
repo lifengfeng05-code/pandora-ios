@@ -4,7 +4,7 @@
 
 > **小米 17 Pro (`pandora`) iOS 27.3 (`24C69`) 真机实测进度与经验（2027-01-01）**：详见 [Documentation/pandora-24C69-progress.zh-CN.md](Documentation/pandora-24C69-progress.zh-CN.md)
 > - **安全模式**：RAM-only 临时启动（`fastboot boot` + `xnuloader`）+ 32 GB `v9` 禁用态 DSU（不刷写 `slot_a`/`boot_b`、不改 GPT）。
-> - ✅ **已实机验证**：进桌面（SpringBoard）、GPU/Metal（Adreno 840v2）、触控/电源键/音量键与音量条、背屏（`reard`）、Wi-Fi（含 5 GHz 与密码框 40.2s 卡顿修复 `components/wifi/inject_wifipw.c`）、外放系统音与提醒音（TDM `0x0800101b` 修复 + 补回 `audiomxd` + 双 CS35L43 功放）、5G 蜂窝上网、蓝牙芯片上电与固件下载（`gngbtfw20.tlv` + `gngbtnv20.p3e`，`patch 0x6d58 → 0x959e`）并移交 Darwin。
+> - ✅ **已实机验证**：进桌面（SpringBoard）、GPU/Metal（Adreno 840v2）、触控/电源键/音量键与音量条、背屏（`reard`）、Wi-Fi（含 5 GHz 与密码框 40.2s 卡顿修复 `libhakios-wifipw.dylib`）、外放系统音与提醒音（TDM `0x0800101b` 修复 + 补回 `audiomxd` + 双 CS35L43 功放）、5G 蜂窝上网、蓝牙芯片上电与固件下载（`gngbtfw20.tlv` + `gngbtnv20.p3e`，`patch 0x6d58 → 0x959e`）并移交 Darwin。
 > - ⚠️ **待继续修复**：`bluetoothd` 启动崩溃（`SIGSEGV`，`unslid pc=0x18c9ed8e4`, `far=0x100000000`）、铃声试听无声、设置蜂窝显示“无 SIM 卡”、语音下行 `0x437f` 通话复测、Safari 搜索框崩溃、主屏横向撕裂。
 
 在**小米 17 Pro**（*pandora*）与**小米 17 Pro Max**（*popsicle*）（第五代骁龙 8 至尊版 / SM8850）上运行 iOS 27，
